@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "appPerifericos",
+    "slug": "appPerifericos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./images/icon.png",
+    "scheme": "appPerifericos",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuorganizacion.appPerifericos",
+      "infoPlist": {
+        "NSCameraUsageDescription": "La aplicación requiere acceso a la cámara para capturar fotografías.",
+        "NSLocationWhenInUseUsageDescription": "La aplicación requiere acceso a tu ubicación mientras está en uso para registrar coordenadas."
+      }
+    },
+    "android": {
+      "package": "com.tuorganizacion.appPerifericos",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./images/favicon.png"
+    }
+  }
+}
+
